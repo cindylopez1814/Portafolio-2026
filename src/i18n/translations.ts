@@ -11,7 +11,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     'li-sub': 'Ver perfil completo →',
     'cv-label': 'Descargar CV',
     // Hero
-    'hero-eyebrow': 'Product Designer · Remote 🌿',
+    'hero-eyebrow': 'Product Designer · UX/UI 🌿',
     'hero-title-1': 'Transformo problemas',
     'hero-title-2': 'complejos en productos',
     'hero-title-3': 'claros y escalables.',
@@ -86,7 +86,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     'footer-t2': 'que ',
     'footer-t3': 'merece buen diseño',
     'footer-cta': '¿Tienes un proyecto? Hablemos.',
-    'footer-sub': 'Disponible para proyectos remotos. Hablemos.',
+    'footer-sub': 'Disponible para proyectos. Hablemos.',
     'footer-sig': 'Diseñado con intención. Construido con cuidado.',
     'nav-label': 'Navegación',
     'contact-label': 'Contacto',
@@ -283,7 +283,8 @@ export const translations: Record<Lang, Record<string, string>> = {
     'cartola-hyp-quote':
       'Si reorganizo la jerarquía, simplifico el lenguaje y destaco los datos críticos, los usuarios interpretarán su información financiera con menos esfuerzo y mayor confianza.',
     'cartola-hyp-eyebrow2': 'Preguntas guía',
-    'cartola-q1': '¿Qué información necesita un usuario no experto para entender su situación financiera de un vistazo?',
+    'cartola-q1':
+      '¿Qué información necesita un usuario no experto para entender su situación financiera de un vistazo?',
     'cartola-q2':
       '¿Qué cambios de diseño reducen más la carga cognitiva en la lectura de una cartola?',
     'cartola-sec-5': 'Hallazgos',
@@ -310,11 +311,14 @@ export const translations: Record<Lang, Record<string, string>> = {
     'cartola-v0-desc':
       'Reorganizar la jerarquía de información. Saldo disponible, resumen claro y movimientos agrupados como prioridad visual. Permite una lectura más rápida y enfocada.',
     'cartola-v1-label': 'Decisión 2',
-    'cartola-v1-desc': 'Simplificar la visualización de movimientos. Información agrupada y estructurada para facilitar el escaneo. Menos ruido, más claridad.',
+    'cartola-v1-desc':
+      'Simplificar la visualización de movimientos. Información agrupada y estructurada para facilitar el escaneo. Menos ruido, más claridad.',
     'cartola-v2-label': 'Decisión 3',
-    'cartola-v2-desc': 'Mejorar el lenguaje (UX writing). Términos complejos reemplazados por lenguaje claro y directo, orientado a usuarios no expertos.',
+    'cartola-v2-desc':
+      'Mejorar el lenguaje (UX writing). Términos complejos reemplazados por lenguaje claro y directo, orientado a usuarios no expertos.',
     'cartola-v3-label': 'Decisión 4 · Final',
-    'cartola-v3-desc': 'Destacar información crítica. Énfasis visual en saldo, cargos relevantes y variaciones importantes. 75% de usuarios lo prefirió en test final.',
+    'cartola-v3-desc':
+      'Destacar información crítica. Énfasis visual en saldo, cargos relevantes y variaciones importantes. 75% de usuarios lo prefirió en test final.',
     'cartola-sec-7': 'Validación de Diseño',
     'cartola-test-t': 'Mapas de calor',
     'cartola-test-em': 'del proceso iterativo',
@@ -390,7 +394,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     avail: 'Disponível para novos desafios',
     'li-sub': 'Ver perfil completo →',
     'cv-label': 'Baixar CV',
-    'hero-eyebrow': 'Product Designer · Remoto · Brasil 🌿',
+    'hero-eyebrow': 'Product Designer · UX/UI · Chile 🌿',
     'hero-title-1': 'Transformo problemas',
     'hero-title-2': 'complexos em produtos',
     'hero-title-3': 'claros e escaláveis.',
@@ -458,7 +462,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     'footer-t2': 'que ',
     'footer-t3': 'merece bom design',
     'footer-cta': 'Tem um projeto? Vamos conversar.',
-    'footer-sub': 'Disponível para projetos remotos. Vamos conversar.',
+    'footer-sub': 'Disponível para projetos. Vamos conversar.',
     'footer-sig': 'Projetado com intenção. Construído com cuidado.',
     'nav-label': 'Navegação',
     'contact-label': 'Contato',
@@ -595,7 +599,8 @@ export const translations: Record<Lang, Record<string, string>> = {
     // ── Cartola de Inversión ──────────────────────
     'cartola-back': 'Voltar',
     'cartola-case-num': 'Caso 02',
-    'cartola-subtitle': 'Redesign de extrato de investimentos para melhorar a compreensão financeira',
+    'cartola-subtitle':
+      'Redesign de extrato de investimentos para melhorar a compreensão financeira',
     'cartola-brief':
       'Análise, hierarquia visual e UX writing para reduzir a carga cognitiva e facilitar decisões de usuários não especialistas.',
     'cartola-meta-role': 'Papel',
@@ -655,8 +660,10 @@ export const translations: Record<Lang, Record<string, string>> = {
     'cartola-hyp-quote':
       'Se eu reorganizar a hierarquia, simplificar a linguagem e destacar os dados críticos, os usuários interpretarão suas informações financeiras com menos esforço e maior confiança.',
     'cartola-hyp-eyebrow2': 'Perguntas norteadoras',
-    'cartola-q1': 'Que informação um usuário não especialista precisa para entender sua situação financeira de relance?',
-    'cartola-q2': 'Quais mudanças de design reduzem mais a carga cognitiva na leitura de um extrato?',
+    'cartola-q1':
+      'Que informação um usuário não especialista precisa para entender sua situação financeira de relance?',
+    'cartola-q2':
+      'Quais mudanças de design reduzem mais a carga cognitiva na leitura de um extrato?',
     'cartola-sec-5': 'Descobertas',
     'cartola-findings-t': 'O que a pesquisa',
     'cartola-findings-em': 'revelou',
@@ -681,11 +688,14 @@ export const translations: Record<Lang, Record<string, string>> = {
     'cartola-v0-desc':
       'Reorganizar a hierarquia de informação. Saldo disponível, resumo claro e movimentações agrupadas como prioridade visual. Leitura mais rápida e focada.',
     'cartola-v1-label': 'Decisão 2',
-    'cartola-v1-desc': 'Simplificar a visualização de movimentações. Informações agrupadas e estruturadas para facilitar o escaneamento. Menos ruído, mais clareza.',
+    'cartola-v1-desc':
+      'Simplificar a visualização de movimentações. Informações agrupadas e estruturadas para facilitar o escaneamento. Menos ruído, mais clareza.',
     'cartola-v2-label': 'Decisão 3',
-    'cartola-v2-desc': 'Melhorar a linguagem (UX writing). Termos complexos substituídos por linguagem clara e direta, voltada para usuários não especialistas.',
+    'cartola-v2-desc':
+      'Melhorar a linguagem (UX writing). Termos complexos substituídos por linguagem clara e direta, voltada para usuários não especialistas.',
     'cartola-v3-label': 'Decisão 4 · Final',
-    'cartola-v3-desc': 'Destacar informação crítica. Ênfase visual em saldo, cobranças relevantes e variações importantes. 75% dos usuários preferiram no teste final.',
+    'cartola-v3-desc':
+      'Destacar informação crítica. Ênfase visual em saldo, cobranças relevantes e variações importantes. 75% dos usuários preferiram no teste final.',
     'cartola-sec-7': 'Validação de Design',
     'cartola-test-t': 'Mapas de calor',
     'cartola-test-em': 'do processo iterativo',
@@ -761,7 +771,7 @@ export const translations: Record<Lang, Record<string, string>> = {
     avail: 'Available for new challenges',
     'li-sub': 'View full profile →',
     'cv-label': 'Download CV',
-    'hero-eyebrow': 'Product Designer · Remote · Brazil 🌿',
+    'hero-eyebrow': 'Product Designer · UX/UI · Chile 🌿',
     'hero-title-1': 'I transform complex',
     'hero-title-2': 'problems into clear',
     'hero-title-3': 'and scalable products.',
@@ -998,13 +1008,13 @@ export const translations: Record<Lang, Record<string, string>> = {
       'Users cannot quickly identify their real balance, understand their transactions or interpret charges and variations. This increases cognitive load and makes financial decision-making harder.',
     'cartola-factor-1-title': 'Information overload',
     'cartola-factor-1-body':
-      'Too much data with no clear visual hierarchy. Users don\'t know where to look first and the reading effort is high.',
+      "Too much data with no clear visual hierarchy. Users don't know where to look first and the reading effort is high.",
     'cartola-factor-2-title': 'Unclear hierarchy',
     'cartola-factor-2-body':
       'The real balance and important variations have no visual prominence. Critical information competes with secondary data.',
     'cartola-factor-3-title': 'Inaccessible technical language',
     'cartola-factor-3-body':
-      'Complex financial terms without context create comprehension barriers for users who aren\'t investment specialists.',
+      "Complex financial terms without context create comprehension barriers for users who aren't investment specialists.",
     'cartola-sec-3': 'Research',
     'cartola-research-t': 'Mixed research',
     'cartola-research-em': 'focused on tasks',
@@ -1027,8 +1037,10 @@ export const translations: Record<Lang, Record<string, string>> = {
     'cartola-hyp-quote':
       'If I reorganize the hierarchy, simplify the language and highlight critical data, users will interpret their financial information with less effort and greater confidence.',
     'cartola-hyp-eyebrow2': 'Guiding questions',
-    'cartola-q1': 'What information does a non-expert user need to understand their financial situation at a glance?',
-    'cartola-q2': 'Which design changes most effectively reduce cognitive load when reading a financial statement?',
+    'cartola-q1':
+      'What information does a non-expert user need to understand their financial situation at a glance?',
+    'cartola-q2':
+      'Which design changes most effectively reduce cognitive load when reading a financial statement?',
     'cartola-sec-5': 'Findings',
     'cartola-findings-t': 'What the research',
     'cartola-findings-em': 'revealed',
@@ -1053,11 +1065,14 @@ export const translations: Record<Lang, Record<string, string>> = {
     'cartola-v0-desc':
       'Reorganize the information hierarchy. Available balance, clear summary and grouped movements as the visual priority. Faster, more focused reading.',
     'cartola-v1-label': 'Decision 2',
-    'cartola-v1-desc': 'Simplify movement visualization. Grouped and structured information to ease scanning. Less noise, more clarity.',
+    'cartola-v1-desc':
+      'Simplify movement visualization. Grouped and structured information to ease scanning. Less noise, more clarity.',
     'cartola-v2-label': 'Decision 3',
-    'cartola-v2-desc': 'Improve the language (UX writing). Complex terms replaced with clear, direct language aimed at non-expert users.',
+    'cartola-v2-desc':
+      'Improve the language (UX writing). Complex terms replaced with clear, direct language aimed at non-expert users.',
     'cartola-v3-label': 'Decision 4 · Final',
-    'cartola-v3-desc': 'Highlight critical information. Visual emphasis on balance, relevant charges and important variations. 75% of users preferred it in the final test.',
+    'cartola-v3-desc':
+      'Highlight critical information. Visual emphasis on balance, relevant charges and important variations. 75% of users preferred it in the final test.',
     'cartola-sec-7': 'Design Validation',
     'cartola-test-t': 'Heatmaps',
     'cartola-test-em': 'of the iterative process',
@@ -1106,10 +1121,10 @@ export const translations: Record<Lang, Record<string, string>> = {
       'The information users need first depends on their goal in that moment. Designing for that specific moment reduces cognitive load.',
     'cartola-learn-2-title': 'Simplify financial language',
     'cartola-learn-2-body':
-      'Replacing technical terms with accessible language doesn\'t simplify the product — it makes it more useful for those who need it most.',
+      "Replacing technical terms with accessible language doesn't simplify the product — it makes it more useful for those who need it most.",
     'cartola-learn-3-title': 'Every decision must reduce friction',
     'cartola-learn-3-body':
-      'Each design decision must aim to remove a concrete obstacle. If it doesn\'t reduce friction for the user, it isn\'t justified.',
+      "Each design decision must aim to remove a concrete obstacle. If it doesn't reduce friction for the user, it isn't justified.",
     'cartola-next-label': 'Next case',
     'cartola-next-title1': 'Design with AI,',
     'cartola-next-title2': 'end to end',
